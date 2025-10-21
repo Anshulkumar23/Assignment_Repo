@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
+    <style>
+        body {
+            background-color: black;
+            font-family: Arial, Helvetica, sans-serif;
+            color: yellow;
+        }
+
+        p {
+            text-align: center;
+            font-size: 28px;
+        }
+
+        .centered {
+            margin: 30px auto;
+            width: 50%;
+            border: 3px solid greenyellow;
+            padding: 20px;
+            border-radius: 15px;
+            background-color: #1a1a1a;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        label {
+            font-size: 20px;
+            color: lightgreen;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"] {
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            font-size: 16px;
+        }
+
+        input[type="submit"] {
+            background-color: greenyellow;
+            color: black;
+            padding: 10px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: limegreen;
+        }
+    </style>
+</head>
+
+<body>
+    <p id="Welcome">Hi, Welcome to the Signup Page</p>
+    <p>Today is {{ day_of_week }}</p>
+    <p>The current time is {{ current_time }}</p>
+
+    <div class="centered">
+        <form action="/submit" method="POST">
+            <label for="name">Full Name:</label>
+            <input type="text" name="name" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" placeholder="Enter your email" required>
+
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password" placeholder="Enter password" required>
+
+            <label for="confirm_password">Confirm Password:</label>
+            <input type="password" name="confirm_password" id="confirm_password" placeholder="Re-enter password" required>
+
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+</body>
+</html>
